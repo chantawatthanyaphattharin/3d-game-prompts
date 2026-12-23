@@ -1,6 +1,6 @@
-# คืนหลอนโบสถ์ร้าง (Chapel Survival)
+# ชำระบาป โบสถ์โบราณ (Chapel Survival)
 
-หนีแม่ชีและยมทูต ตามหาเครื่องรางศักดิ์สิทธิ์ 5 ชิ้นในโบสถ์ร้างกลางสุสาน
+หนีแม่ชีและยมทูต ตามหาเครื่องรางศักดิ์สิทธิ์ 5 ชิ้นในโบสถ์โบราณกลางสุสาน
 
 ดัดแปลงจาก prompt [คืนหลอนเรือนไทย: หนีกระสือและเปรต](https://github.com/ohmiler/awesome-thai-3d-game-prompts) โดย ohmiler
 
@@ -9,7 +9,7 @@
 ```text
 Create a complete, playable 3D first-person survival horror game in a single HTML file using Three.js (ES module CDN), procedural geometry, CanvasTextures, and Web Audio API (no external models, images or sound files). All in-game text is in Thai.
 
-Theme: "คืนหลอนโบสถ์ร้าง (Chapel Survival)" — survive a moonlit night in an abandoned Gothic church surrounded by a vast graveyard, haunted by the Nun (แม่ชี) and the Psychopomp (ยมทูต ผู้ควบคุมดวงวิญญาณ).
+Theme: "ชำระบาป โบสถ์โบราณ (Chapel Survival)" — survive a moonlit night in an ancient, abandoned Gothic church surrounded by a vast graveyard, haunted by the Nun (แม่ชี) and the Psychopomp (ยมทูต ผู้ควบคุมดวงวิญญาณ).
 
 Visuals & Atmosphere:
 - Moonlit night with dark-blue FogExp2, drifting clouds, a large pale moon behind the church, low ground mist, and lightning storms.
@@ -17,8 +17,8 @@ Visuals & Atmosphere:
 - Church: enterable Gothic stone church with a bell tower and spire, pointed-arch doors (front and both sides), glowing procedural stained-glass windows with moonlight shafts, a rose window, columns and arches, timber roof trusses, rows of pews, a red carpet, candle racks and chandeliers, a pulpit, confessionals, a sacristy, and a stone altar.
 - Graveyard: hundreds of instanced graves (round, shouldered and pointed headstones, crosses, Celtic crosses, obelisks, weeping angels) with engraved textures and red votive candles; enterable family mausoleums, a freshly dug open grave with a coffin, an old well, a ring of stone angels, a giant dead tree, bare trees, grass, crows, and an iron fence.
 - Procedural Ghosts:
-  1. The Nun (แม่ชี): floating figure in a ragged black habit, white wimple and veil, cracked pale face with hollow bleeding eyes and a gaping mouth, long clawed fingers, a rosary, and red embers. She patrols the church and graveyard, hums a melody that reveals her position, dims nearby candles, and chases the player when spotted.
-  2. The Psychopomp (ยมทูต): towering hooded figure about 8 metres tall with a skull face, bone antlers, tattered robes, and a tall staff holding a glowing teal soul lantern. Appears among the graves in lightning flashes with a chilling whistle; graveyard soul wisps drift into the lantern when it calls.
+  1. The Nun (แม่ชี): floating faceless figure in a ragged black habit and a dark veil. A smooth white wimple frames a pitch-black void where the face should be (wide at the temples, tapering to the chin and fading into shadow), with only two glowing red eyes inside. A wide white shoulder cape with a wavy hem and pointed shoulders, long bony clawed fingers, a rosary, and red embers. She patrols the church and graveyard, hums a melody that reveals her position, dims nearby candles, and chases the player when spotted.
+  2. The Psychopomp (ยมทูต): towering faceless wraith about 8 metres tall: a deep drooping hood with nothing but blackness inside, layered dark blue-grey robes torn into holes and long ragged strips that stream behind it, skeletal hands (one hanging like a claw, one reaching out), and swirling blue-black smoke rising around its body. No staff, no antlers, no visible face. Appears among the graves in lightning flashes with a chilling whistle; graveyard soul wisps drift into its hand when it calls.
 
 Gameplay & Controls:
 - Pointer Lock FPS controls: WASD to move, Shift to sprint (stamina bar), C to crouch, F to toggle flashlight, E to interact/collect/hide, P to pause. Add drag-to-look and touch controls as fallbacks.
@@ -42,8 +42,8 @@ Performance: merge static geometry by material, use InstancedMesh for graves, tr
 ## ภาพจากในเกม
 
 <table>
-<tr><td><img src="screenshots/1.jpg" alt="หน้าแรกของเกม โบสถ์ร้างใต้แสงจันทร์"></td><td><img src="screenshots/2.jpg" alt="ยมทูตถือตะเกียงวิญญาณกลางสุสาน"></td></tr>
-<tr><td><img src="screenshots/3.jpg" alt="โถงในโบสถ์กับกระจกสี"></td><td><img src="screenshots/4.jpg" alt="แม่ชีไล่ล่าในโบสถ์"></td></tr>
+<tr><td><img src="screenshots/1.jpg" alt="หน้าแรกของเกม โบสถ์โบราณใต้แสงจันทร์"></td><td><img src="screenshots/2.jpg" alt="ยมทูตในผ้าคลุมขาดวิ่นกลางสุสาน"></td></tr>
+<tr><td><img src="screenshots/3.jpg" alt="โถงในโบสถ์กับกระจกสี"></td><td><img src="screenshots/4.jpg" alt="แม่ชีไร้หน้าตาแดงในโบสถ์"></td></tr>
 <tr><td><img src="screenshots/5.jpg" alt="เก็บเครื่องรางศักดิ์สิทธิ์"></td><td><img src="screenshots/6.jpg" alt="มองแม่ชีจากในที่ซ่อน"></td></tr>
 </table>
 
